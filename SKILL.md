@@ -1,7 +1,7 @@
 ---
 name: baby-steps-report
-description: 撰写与重构易读的 step-by-step 科学推导报告（notes/讲解体）：self-contained、无跳步（no handwaving）、以问题链组织，同时防止过度防御、冗长无用证明、版本补丁体与纯白文字墙；默认中文 XeLaTeX 编译为 PDF（按需中英双语）并附落盘验证脚本。适用于：(1) 从零写推导报告/研究笔记/总结讨论；(2) 对难读长报告做可读性重构与瘦身；(3) 对已有讲解报告做追问补写；(4) 吸收外部严格性审核意见（如 Codex 审计）同时守住易读文风。不适用于正式论文（paper/manuscript/PRL/SM），也不适用于用户自己写的严肃科研 notes（通常为英文、偏论文手稿）。
-argument-hint: <主题、重构目标或审计意见；附上 notes / 报告路径>
+description: "Write and refactor readable, step-by-step scientific derivation reports (pedagogical notes): self-contained, no handwaving, organized as a question chain while avoiding over-defensiveness, bloated unnecessary proofs, patch-style text, and walls of prose; compiles to PDF via XeLaTeX with standalone verification scripts. Use when: (1) drafting derivation reports, research notes, or discussion summaries from scratch; (2) refactoring and slimming down hard-to-read long reports; (3) adding follow-up explanations to an existing pedagogical report; or (4) incorporating external rigor audits (such as Codex audits) while preserving readability. Do not use for formal papers (manuscript/PRL/SM) or the author's own manuscript-style research notes."
+argument-hint: "<topic, refactoring goal, or audit feedback; include paths to notes or reports>"
 allowed-tools:
   - Read
   - Write
